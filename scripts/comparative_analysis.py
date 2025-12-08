@@ -5,6 +5,7 @@ Compares Serial, OpenMP, MPI, and CUDA implementations
 Generates side-by-side bar charts matching the specified format
 """
 
+import utils.session
 import subprocess
 import matplotlib.pyplot as plt
 import numpy as np

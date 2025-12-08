@@ -16,5 +16,6 @@ results/*.csv
 *.module_id
 
 # Editor files
-.vscode/
 *.swp
+config.bat
+node_modules
